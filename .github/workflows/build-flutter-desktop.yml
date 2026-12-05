@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ref:
-        description: "ME-Frp-v5-Android branch or commit SHA on CNB"
+        description: "mefrp-v5-flutter-launcher branch or commit SHA on CNB"
         required: false
         default: "master"
         type: string
@@ -75,7 +75,7 @@ jobs:
             git -C "$dir" fetch --depth 1 origin "$ref"
             git -C "$dir" checkout -qf FETCH_HEAD
           }
-          clone_ref "https://cnb.cool/acmecloud/menet/mefrp-v5-android.git" "$APP_REF" app
+          clone_ref "https://cnb.cool/acmecloud/menet/mefrp-v5-flutter-launcher.git" "$APP_REF" app
           clone_ref "https://cnb.cool/acmecloud/menet/mefrp-v5-core.git" "$CORE_REF" core
           clone_ref "https://cnb.cool/acmecloud/menet/mefrp-v5-daemon.git" "$DAEMON_REF" daemon
 
