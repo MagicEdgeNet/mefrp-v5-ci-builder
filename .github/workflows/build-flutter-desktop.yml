@@ -198,5 +198,5 @@ jobs:
           name: mefrp-flutter-${{ matrix.name }}-${{ inputs.dispatch_id }}
           retention-days: 1
           path: |
-            app/release/packages/mefrp-android_*
+            app/release/packages/mefrp-flutter-launcher_*
             !app/release/packages/SHA256SUMS

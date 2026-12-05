@@ -206,5 +206,5 @@ jobs:
           name: mefrp-tauri-${{ matrix.name }}-${{ inputs.dispatch_id }}
           retention-days: 1
           path: |
-            launcher/release/packages/mefrp-launcher_*
+            launcher/release/packages/mefrp-tauri-launcher_*
             !launcher/release/packages/SHA256SUMS
