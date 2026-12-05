@@ -157,8 +157,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
-          cache: pnpm
-          cache-dependency-path: launcher/pnpm-lock.yaml
 
       - name: Setup Go (fallback only)
         if: steps.fetch_sidecars.outputs.prebuilt != 'true'
