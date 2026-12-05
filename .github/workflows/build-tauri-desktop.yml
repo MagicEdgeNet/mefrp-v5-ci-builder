@@ -88,6 +88,7 @@ jobs:
       - name: Clone TauriLauncher from CNB
         shell: bash
         env:
+          CNB_READ_TOKEN: ${{ secrets.CNB_READ_TOKEN }}
           APP_REF: ${{ inputs.ref }}
         run: |
           set -euo pipefail
@@ -129,6 +130,7 @@ jobs:
         if: steps.fetch_sidecars.outputs.prebuilt != 'true'
         shell: bash
         env:
+          CNB_READ_TOKEN: ${{ secrets.CNB_READ_TOKEN }}
           CORE_REF: ${{ inputs.core_ref }}
           DAEMON_REF: ${{ inputs.daemon_ref }}
         run: |
